@@ -1,4 +1,5 @@
 # 1 - Prompt templates (five best prompts)
+Earlier class work (PDFs): https://github.com/nagandlalaxminilekha2624-blip/my_ai_portfolio_44111166/tree/main/1-prompt_templates%2805-12-2026%29
 
 
 For each prompt: the original weak prompt, the improved prompt, and a **measured** result (say how you measured: e.g. "ran both on 5 inputs, counted correct answers").
