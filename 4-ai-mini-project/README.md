@@ -2,7 +2,7 @@
 
 T.I.M.E. Generative AI mini-project. A learner describes a goal ("become a data analyst in 3 months, 10 hours a week") and gets an **ordered course path** from a catalogue, with a weekly schedule and a reason for every course.
 
-**Live app:** TODO paste your Streamlit Community Cloud link
+**Live app:**  https://gen-ai-course-recommender-44111166-hjqgbmjtl7e68aczsddzpj.streamlit.app
 
 ## 1. Problem and dataset source
 Learners don't know which courses to take, in what order, or whether the path fits their time.
