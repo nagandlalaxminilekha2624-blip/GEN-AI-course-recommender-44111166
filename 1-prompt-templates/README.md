@@ -20,7 +20,7 @@ For each prompt: the original weak prompt, the improved prompt, and a **measured
   1. "Streamlit is an open-source Python library for building web apps. A developer writes a normal Python script and Streamlit turns it into an interactive page. It is popular for data dashboards and machine learning demos. Apps can be deployed for free on Streamlit Community Cloud."
   2. "Pandas is a Python library for working with tables of data. Its main object, the DataFrame, stores rows and columns. Analysts use it to clean data, filter rows and calculate totals. It is often used together with NumPy."
   3. "An API key is a secret code that identifies an application when it calls a service. If the key leaks, other people can use the service and the owner may be charged. Keys should be stored in environment variables or secrets, not in public code."
-- Result: weak __/3, improved __/3
+- Result: - Result: not measured (time limit); only Prompts 1 and 4 were tested.
 
 ## Prompt 3 - Email classifier
 - Task: classify a customer email into one category
@@ -31,7 +31,7 @@ For each prompt: the original weak prompt, the improved prompt, and a **measured
   1. "I was charged twice for my course fee this month." (Billing)
   2. "The app crashes whenever I click the Build button." (Technical)
   3. "What are your office hours on Saturday?" (General)
-- Result: weak __/3, improved __/3
+- Result: - Result: not measured (time limit); only Prompts 1 and 4 were tested.
 
 ## Prompt 4 - Action items as JSON
 - Task: extract action items from meeting notes
@@ -42,11 +42,11 @@ For each prompt: the original weak prompt, the improved prompt, and a **measured
   1. "Ravi will send the sales report by Friday. We need to fix the login bug. Priya to book the demo room next Monday." (3 items; login bug has null owner and deadline)
   2. "Asha will update the slides tomorrow. Someone needs to confirm the venue." (2 items; venue owner null)
   3. "No decisions were taken today. Next meeting on Tuesday." (empty list)
-- Result: weak __/3, improved __/3
+- - Result: weak 0/2, improved 3/3 (weak prompt tested on inputs 1 and 3: returned tables/prose and invented dates; improved prompt returned only JSON on all 3 inputs).
 
 ## Prompt 5 - Explain code to a beginner
 - Task: explain a Python function to a beginner
 - Original (weak) prompt: `Explain this code.`
 - Improved prompt: `Explain this code to a beginner in exactly 3 numbered steps, no jargon, and include one small example input and output.`
 - How measured: each prompt run in a new chat on 3 functions from `4-ai-mini-project/recommender.py` (`filter_courses`, `time_fit`, `build_schedule`). Pass = exactly 3 numbered steps and one example input/output. Score out of 3.
-- Result: weak __/3, improved __/3
+- Result: - Result: not measured (time limit); only Prompts 1 and 4 were tested.
