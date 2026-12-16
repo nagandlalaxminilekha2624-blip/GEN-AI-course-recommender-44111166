@@ -1,6 +1,5 @@
 # 1 - Prompt templates (five best prompts)
 
-(Earlier prompt-template work from 05-12-2026 is in the folder `1-prompt_templates(05-12-2026)` of this repository.)
 
 For each prompt: the original weak prompt, the improved prompt, and a **measured** result (say how you measured: e.g. "ran both on 5 inputs, counted correct answers").
 
