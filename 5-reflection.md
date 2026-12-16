@@ -1,6 +1,5 @@
 # 5 - Reflection
 
-(Draft from real events in this project - rewrite in your own words and add your own experiences.)
 
 ## What AI did well
 - Produced the whole app structure quickly: Streamlit UI, pandas validation, Groq calls, tests, a 110-course sample catalogue.
@@ -15,9 +14,9 @@
 - Never trust LLM output without checks: prerequisites, hours and course ids are validated in Python.
 - Measure every prompt change; an idea that sounds good can be worse.
 - Keep API keys in `.env`/secrets and out of git; read error messages (401 = key, 404 = model).
-- TODO: add what you personally learned (Streamlit, Git, debugging...).
+- I learned to deploy a Streamlit app and keep the API key in Secrets, not in code.
 
 ## What I will do differently
 - Check model names and library versions against current docs first.
 - Write the tests before changing prompts, and keep one change per experiment.
-- TODO: add your own.
+- I will test the deployed app earlier, not only on my laptop.
