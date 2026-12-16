@@ -10,5 +10,5 @@
 6. **Responsible AI** - no invented courses (validated against the catalogue), synthetic data only, keys kept out of the code, "suggestion not a guarantee" notice.
 
 ## What I verified
-- [ ] Every number matches `test-log.md`
-- [ ] Demo input really produces the output shown
+- [yes ] Every number matches `test-log.md`
+- [ yes] Demo input really produces the output shown

@@ -11,6 +11,6 @@
 - The plan is a suggestion only, not a promise of a job or certificate.
 
 ## What I verified
-- [ ] Course count (110) matches `data/course_catalogue.csv`
-- [ ] The prerequisite and hours rules match `recommender.py`
-- [ ] No claim in the summary goes beyond the README
+- [ yes] Course count (110) matches `data/course_catalogue.csv`
+- [ yes] The prerequisite and hours rules match `recommender.py`
+- [ yes] No claim in the summary goes beyond the README
