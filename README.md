@@ -1,11 +1,10 @@
 # My AI Portfolio
 
-- **Name:** TODO your full name
-- **Course / Batch:** T.I.M.E. Generative AI - Placement Training Programme, TODO batch
-- **GitHub username:** TODO
+- **Name:** NAGANDLA LAXMI NILEKHA
+- **Course / Batch:** T.I.M.E. Generative AI - Placement Training Programme, B.E CSE 2024-2028
+- **GitHub username:**  nagandlalaxminilekha2624-blip
 
 ## Skills learned
-(Edit this list so it only contains what you really learned.)
 - Prompt engineering: weak vs improved prompts, and measuring the difference
 - Using AI to write code, then finding and fixing its bugs
 - AI for productivity: summary, email, slide outline - and verifying them
@@ -19,7 +18,7 @@
 | [1-prompt-templates](1-prompt-templates/README.md) | Five prompts: weak -> improved -> measured result |
 | [2-ai-coding](2-ai-coding/README.md) | AI-written code, one bug I found, the fix |
 | [3-productivity](3-productivity/) | AI-made summary, email and slide outline + what I verified |
-| [4-ai-mini-project](4-ai-mini-project/PROJECT_EVIDENCE.md) | **Online Course Recommender (AI-54)** - full project and evidence |
+| [4-ai-mini-project](4-ai-mini-project/README.md) | **Online Course Recommender (AI-54)** - full project and evidence |
 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed, what I learned |
 
 ## Mini-project (AI-54): Online Course Recommender
