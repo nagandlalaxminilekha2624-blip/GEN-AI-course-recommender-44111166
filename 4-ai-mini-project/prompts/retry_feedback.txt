@@ -1,0 +1,6 @@
+Your previous answer was rejected by automatic checks:
+{{errors}}
+
+Previous course_ids: {{previous}}
+
+Fix every problem and reply again with the full JSON object in the same format.

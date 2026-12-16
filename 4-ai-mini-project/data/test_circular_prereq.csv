@@ -1,0 +1,9 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+C101,Python Basics (test),SampleLearn,Beginner,12,python;programming basics,
+C102,Pandas Analysis (test),SampleLearn,Intermediate,14,pandas;data analysis,C101
+C103,Dashboards (test),SampleLearn,Intermediate,10,data visualization;dashboards,C102
+C901,Loop A (test),SampleLearn,Intermediate,8,data analysis;sql,C903
+C902,Loop B (test),SampleLearn,Intermediate,8,data analysis;sql,C901
+C903,Loop C (test),SampleLearn,Intermediate,8,data analysis;sql,C902
+C904,Depends on loop (test),SampleLearn,Advanced,8,data analysis;sql,C903
+C950,Orphan prerequisite (test),SampleLearn,Advanced,8,data analysis,C999

@@ -1,0 +1,111 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+C001,Excel for Data Analysis,DemoAcademy,Beginner,10,excel;spreadsheets;data cleaning,
+C002,Statistics Fundamentals,CodePath Sample,Beginner,15,statistics;probability;descriptive statistics,
+C003,SQL for Beginners,SkillBridge Demo,Beginner,12,sql;databases;queries,
+C004,Data Analysis with Pandas,SampleLearn,Intermediate,16,pandas;data analysis;data wrangling,C011
+C005,Data Visualization with Matplotlib,DemoAcademy,Intermediate,12,data visualization;matplotlib;seaborn,C004
+C006,Power BI Dashboards,CodePath Sample,Intermediate,14,power bi;dashboards;business intelligence,C001
+C007,Advanced SQL for Analytics,SkillBridge Demo,Intermediate,14,sql;window functions;analytics,C003
+C008,Exploratory Data Analysis in Practice,SampleLearn,Intermediate,18,eda;data storytelling;data analysis,C004
+C009,A/B Testing and Inferential Statistics,DemoAcademy,Advanced,16,hypothesis testing;ab testing;statistics,C002
+C010,Data Analyst Capstone Portfolio,CodePath Sample,Advanced,25,portfolio;case study;data analysis;sql,C008
+C011,Python Programming Basics,SkillBridge Demo,Beginner,15,python;programming basics;variables;loops,
+C012,Python Functions and Modules,SampleLearn,Beginner,10,python;functions;modules,C011
+C013,Object-Oriented Python,DemoAcademy,Intermediate,14,python;oop;classes,C012
+C014,Python File Handling and APIs,CodePath Sample,Intermediate,12,python;apis;json;file handling,C012
+C015,Python Testing with Pytest,SkillBridge Demo,Intermediate,8,python;testing;pytest,C013
+C016,Web Scraping with Python,SampleLearn,Intermediate,10,web scraping;python;beautifulsoup,C014
+C017,Python Automation Projects,DemoAcademy,Intermediate,12,automation;python;scripting,C014
+C018,Advanced Python Concurrency,CodePath Sample,Advanced,12,python;concurrency;asyncio,C013
+C019,Building REST APIs with FastAPI,SkillBridge Demo,Advanced,16,fastapi;rest api;python,C014
+C020,Python Packaging and Deployment,SampleLearn,Advanced,8,packaging;deployment;python,C015
+C021,Math for Machine Learning,DemoAcademy,Beginner,14,linear algebra;calculus;math for ml,
+C022,Machine Learning Fundamentals,CodePath Sample,Intermediate,20,machine learning;scikit-learn;supervised learning,C004
+C023,Feature Engineering,SkillBridge Demo,Intermediate,12,feature engineering;preprocessing;machine learning,C022
+C024,Model Evaluation and Tuning,SampleLearn,Intermediate,10,model evaluation;hyperparameter tuning;cross validation,C022
+C025,Unsupervised Learning,DemoAcademy,Intermediate,12,clustering;pca;unsupervised learning,C022
+C026,Deep Learning with TensorFlow,CodePath Sample,Advanced,24,deep learning;neural networks;tensorflow,C024
+C027,Computer Vision Essentials,SkillBridge Demo,Advanced,20,computer vision;cnn;image classification,C026
+C028,Natural Language Processing Basics,SampleLearn,Advanced,20,nlp;text processing;transformers,C026
+C029,MLOps Fundamentals,DemoAcademy,Advanced,16,mlops;model deployment;monitoring,C024
+C030,Machine Learning Capstone,CodePath Sample,Advanced,30,capstone;machine learning;portfolio,C024
+C031,Introduction to Generative AI,SkillBridge Demo,Beginner,6,generative ai;llm basics;ai ethics,
+C032,Prompt Engineering Essentials,SampleLearn,Beginner,8,prompt engineering;llm;prompting,C031
+C033,Building Apps with LLM APIs,DemoAcademy,Intermediate,12,llm api;groq;python,C032
+C034,Streamlit for AI Apps,CodePath Sample,Intermediate,8,streamlit;ui;python,C012
+C035,Retrieval Augmented Generation,SkillBridge Demo,Advanced,16,rag;embeddings;vector databases,C033
+C036,LLM Evaluation and Safety,SampleLearn,Advanced,10,llm evaluation;responsible ai;safety,C033
+C037,AI Agents and Tool Use,DemoAcademy,Advanced,14,ai agents;tool use;function calling,C033
+C038,Fine-tuning Language Models,CodePath Sample,Advanced,18,fine-tuning;llm;transformers,C033
+C039,Generative AI Capstone,SkillBridge Demo,Advanced,24,capstone;generative ai;portfolio,C035
+C040,Responsible AI and Governance,SampleLearn,Intermediate,8,responsible ai;ai governance;bias,C031
+C041,HTML and CSS Basics,DemoAcademy,Beginner,12,html;css;web basics,
+C042,JavaScript Fundamentals,CodePath Sample,Beginner,16,javascript;dom;es6,C041
+C043,Responsive Web Design,SkillBridge Demo,Beginner,10,responsive design;flexbox;css grid,C041
+C044,React Fundamentals,SampleLearn,Intermediate,18,react;components;hooks,C042
+C045,State Management in React,DemoAcademy,Intermediate,10,redux;state management;react,C044
+C046,Node.js and Express,CodePath Sample,Intermediate,16,node.js;express;backend,C042
+C047,MongoDB for Developers,SkillBridge Demo,Intermediate,10,mongodb;nosql;databases,C046
+C048,Full Stack MERN Project,SampleLearn,Advanced,30,mern;full stack;portfolio,C047
+C049,TypeScript for Developers,DemoAcademy,Intermediate,12,typescript;types;javascript,C042
+C050,Web Performance and Accessibility,CodePath Sample,Advanced,10,web performance;accessibility;seo,C044
+C051,Java Programming Basics,SkillBridge Demo,Beginner,18,java;oop basics;syntax,
+C052,Java Collections and Generics,SampleLearn,Intermediate,12,java;collections;generics,C051
+C053,Java OOP Design,DemoAcademy,Intermediate,14,java;oop;design patterns,C051
+C054,JDBC and Databases with Java,CodePath Sample,Intermediate,10,jdbc;sql;java,C052
+C055,Spring Boot Fundamentals,SkillBridge Demo,Intermediate,18,spring boot;rest api;java,C053
+C056,Spring Data JPA,SampleLearn,Advanced,12,jpa;hibernate;spring boot,C055
+C057,Spring Security,DemoAcademy,Advanced,12,spring security;jwt;authentication,C055
+C058,Microservices with Spring Cloud,CodePath Sample,Advanced,20,microservices;spring cloud;java,C056
+C059,Java Testing with JUnit,SkillBridge Demo,Intermediate,8,junit;mockito;testing,C053
+C060,Java Full Stack Capstone,SampleLearn,Advanced,28,java;full stack;portfolio,C056
+C061,Linux Command Line Basics,DemoAcademy,Beginner,10,linux;shell;command line,
+C062,Git and GitHub Essentials,CodePath Sample,Beginner,6,git;github;version control,
+C063,Networking Fundamentals,SkillBridge Demo,Beginner,10,networking;tcp/ip;dns,
+C064,Cloud Computing Concepts,SampleLearn,Beginner,8,cloud;iaas;paas,C063
+C065,Docker Containers,DemoAcademy,Intermediate,12,docker;containers;devops,C061
+C066,CI/CD with GitHub Actions,CodePath Sample,Intermediate,10,ci/cd;github actions;automation,C062
+C067,Kubernetes Essentials,SkillBridge Demo,Advanced,18,kubernetes;orchestration;devops,C065
+C068,Infrastructure as Code with Terraform,SampleLearn,Advanced,14,terraform;iac;cloud,C064
+C069,Cloud Monitoring and Logging,DemoAcademy,Intermediate,8,monitoring;logging;observability,C064
+C070,DevOps Capstone Pipeline,CodePath Sample,Advanced,24,devops;ci/cd;portfolio,C066
+C071,Cybersecurity Fundamentals,SkillBridge Demo,Beginner,10,cybersecurity;threats;security basics,
+C072,Network Security,SampleLearn,Intermediate,14,network security;firewalls;vpn,C071
+C073,Web Application Security,DemoAcademy,Intermediate,14,owasp;web security;xss,C071
+C074,Cryptography Basics,CodePath Sample,Intermediate,10,cryptography;encryption;hashing,C071
+C075,Ethical Hacking Introduction,SkillBridge Demo,Intermediate,16,ethical hacking;penetration testing;kali linux,C072
+C076,Security Operations and SIEM,SampleLearn,Advanced,16,soc;siem;incident response,C072
+C077,Digital Forensics Basics,DemoAcademy,Advanced,14,digital forensics;evidence;investigation,C075
+C078,Cloud Security,CodePath Sample,Advanced,12,cloud security;iam;compliance,C072
+C079,Secure Coding Practices,SkillBridge Demo,Intermediate,10,secure coding;vulnerabilities;owasp,C073
+C080,Cybersecurity Capstone,SampleLearn,Advanced,24,capstone;cybersecurity;portfolio,C076
+C081,Design Thinking Basics,DemoAcademy,Beginner,8,design thinking;user research;empathy,
+C082,UI Design Principles,CodePath Sample,Beginner,10,ui design;typography;color theory,C081
+C083,Figma for Beginners,SkillBridge Demo,Beginner,10,figma;prototyping;wireframes,C082
+C084,UX Research Methods,SampleLearn,Intermediate,12,ux research;interviews;usability testing,C081
+C085,Interaction Design,DemoAcademy,Intermediate,12,interaction design;user flows;micro interactions,C083
+C086,Design Systems,CodePath Sample,Advanced,14,design systems;components;accessibility,C085
+C087,Mobile App Design,SkillBridge Demo,Intermediate,14,mobile design;ios;android,C083
+C088,UX Writing,SampleLearn,Intermediate,8,ux writing;microcopy;content design,C082
+C089,Usability Testing in Practice,DemoAcademy,Advanced,10,usability testing;analytics;ux research,C084
+C090,UI/UX Portfolio Project,CodePath Sample,Advanced,24,portfolio;case study;ui ux,C086
+C091,Digital Marketing Foundations,SkillBridge Demo,Beginner,10,digital marketing;marketing basics;channels,
+C092,SEO Fundamentals,SampleLearn,Beginner,10,seo;keywords;on page seo,C091
+C093,Content Marketing,DemoAcademy,Beginner,8,content marketing;copywriting;blogging,C091
+C094,Social Media Marketing,CodePath Sample,Intermediate,10,social media;campaigns;engagement,C091
+C095,Google Ads and PPC,SkillBridge Demo,Intermediate,12,google ads;ppc;paid media,C091
+C096,Email Marketing Automation,SampleLearn,Intermediate,8,email marketing;automation;crm,C093
+C097,Marketing Analytics with GA4,DemoAcademy,Intermediate,12,google analytics;marketing analytics;kpis,C091
+C098,Advanced SEO and Technical Audits,CodePath Sample,Advanced,12,technical seo;site audits;seo,C092
+C099,Conversion Rate Optimization,SkillBridge Demo,Advanced,10,cro;ab testing;landing pages,C097
+C100,Digital Marketing Capstone,SampleLearn,Advanced,20,capstone;digital marketing;portfolio,C095
+C101,Kotlin Basics,DemoAcademy,Beginner,14,kotlin;programming basics;android,
+C102,Android Studio and UI Layouts,CodePath Sample,Beginner,12,android;ui layouts;xml,C101
+C103,Jetpack Compose,SkillBridge Demo,Intermediate,16,jetpack compose;android ui;kotlin,C102
+C104,Android Data Storage with Room,SampleLearn,Intermediate,10,room;sqlite;android,C102
+C105,Networking with Retrofit,DemoAcademy,Intermediate,10,retrofit;rest api;android,C102
+C106,Android Architecture MVVM,CodePath Sample,Advanced,14,mvvm;architecture;android,C103
+C107,Firebase for Mobile Apps,SkillBridge Demo,Intermediate,10,firebase;authentication;android,C105
+C108,Android Testing,SampleLearn,Advanced,8,android testing;espresso;unit testing,C106
+C109,Publishing to Play Store,DemoAcademy,Advanced,6,play store;release;app signing,C106
+C110,Android Capstone App,CodePath Sample,Advanced,26,capstone;android;portfolio,C106

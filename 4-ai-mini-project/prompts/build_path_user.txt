@@ -1,0 +1,9 @@
+Learner profile:
+- goal: {{goal}}
+- current_level: {{current_level}}
+- weekly_hours: {{weekly_hours}}
+- weeks_available: {{duration_weeks}}
+- available_hours: {{available_hours}}
+
+Candidate courses (JSON):
+{{candidates}}
