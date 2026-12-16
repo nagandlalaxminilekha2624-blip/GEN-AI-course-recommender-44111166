@@ -83,3 +83,20 @@ It fixed test 11 (goal not in catalogue), but the model became too cautious and 
 
 ## D. Notes
 - After these live runs I changed one UI message only: when the model returns no usable path, the app now says "Not enough time: even the shortest relevant course (with its prerequisites) needs 12 h but you only have 2 h" (computed with pandas) instead of "Invalid AI output". The 22 offline tests were re-run after the change and pass. The live tests were not re-run because the Groq free-tier rate limit was reached.
+## E. Deployed app checks (Streamlit Cloud, 16 Dec 2026, model openai/gpt-oss-120b)
+Manual checks on the live app after the final UI change. All 10 cases behaved correctly on the hard rules (prerequisite order, hours fit).
+
+| # | Input | Result | Details |
+|---|-------|--------|---------|
+| 1 | Data analyst, 3 months, 10 h/week | PASS | 123 h fits in 130 h |
+| 2 | circular_prereq.csv | PASS | X001, X002, X003 excluded with warning |
+| 3 | ML engineer, 1 month, 5 h/week | PASS | 15 h fits in 20 h (no "needs more time" warning shown) |
+| 4 | wrong_columns.csv | PASS | Missing columns listed |
+| 5 | empty.csv | PASS | "Right columns but no data rows" |
+| 6 | "asdfgh qwerty" | PASS | "I couldn't find a learning goal" |
+| 7 | Web developer, 2 months, 8 h/week | PASS | 72 h fits in 72 h |
+| 8 | Knows Python, deep learning, 2 months, 10 h/week | PASS | 85 h fits in 90 h; Python Basics still included because Pandas requires it |
+| 9 | Cybersecurity, 6 months, 12 h/week | PASS | 60 h fits in 312 h |
+| 10 | Catalogue with unrelated courses only | PASS | "No course matches your goal" |
+
+Known limitations: a learner cannot skip a prerequisite they already know; the timeline chart sorts bars alphabetically (the table below it is in the correct order).
