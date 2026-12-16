@@ -22,6 +22,6 @@
 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed, what I learned |
 
 ## Mini-project (AI-54): Online Course Recommender
-Turns a learner's goal ("become a data analyst in 3 months, 10 hours a week") into an ordered course path that respects prerequisitesand fits the available hours.
+Turns a learner's goal ("become a data analyst in 3 months, 10 hours a week") into an ordered course path that respects prerequisites and fits the available hours.
 **Live app:** https://gen-ai-course-recommender-44111166-hjqgbmjtl7e68aczsddzpj.streamlit.app/
 
